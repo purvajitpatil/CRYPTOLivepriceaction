@@ -4,6 +4,12 @@
 
 `HTML` `CSS` `JavaScript` `CoinGecko API`
 
+## Screenshots
+
+![Landing page with live prices](screenshots/home.png)
+
+Prices as shown on 29 December 2026.
+
 ## Features
 
 - Prices from the free CoinGecko API, refreshed every 30 seconds.

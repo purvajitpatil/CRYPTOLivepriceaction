@@ -2,6 +2,8 @@ const btc = document.getElementById("btc");
 const eth = document.getElementById("eth");
 const doge = document.getElementById("doge");
 
+const usd = (n) => `$${n.toLocaleString("en-US", { maximumFractionDigits: n < 1 ? 4 : 2 })}`;
+
 async function fetchPrices() {
     try {
         const res = await fetch(
@@ -12,9 +14,9 @@ async function fetchPrices() {
 
         const data = await res.json();
 
-        btc.textContent = `$${data.bitcoin.usd.toLocaleString()}`;
-        eth.textContent = `$${data.ethereum.usd.toLocaleString()}`;
-        doge.textContent = `$${data.dogecoin.usd.toLocaleString()}`;
+        btc.textContent = usd(data.bitcoin.usd);
+        eth.textContent = usd(data.ethereum.usd);
+        doge.textContent = usd(data.dogecoin.usd);
     } catch {
         btc.textContent = "—";
         eth.textContent = "—";

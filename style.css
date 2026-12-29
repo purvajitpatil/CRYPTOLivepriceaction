@@ -79,6 +79,7 @@ nav a {
 
 .hero-illustration img {
     width: 520px;
+    mix-blend-mode: screen;
 }
 
 /* ================= COIN PRICES ================= */
