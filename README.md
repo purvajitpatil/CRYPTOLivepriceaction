@@ -1,142 +1,32 @@
-Love that you’re polishing this 👌
-Here’s a **clean, professional, recruiter-ready README.md** you can copy-paste directly into your repo.
+# Crypto Live Price Action
 
----
+**A landing page that shows live Bitcoin, Ethereum and Dogecoin prices in US dollars.** Written in plain HTML, CSS and JavaScript, without a framework or a build step.
 
-# 🚀 Crypto Live Price Action
+`HTML` `CSS` `JavaScript` `CoinGecko API`
 
-A modern and responsive **Crypto Live Price Action** web application that displays **real-time cryptocurrency prices** with a clean UI.
-Built using **HTML, CSS, and JavaScript**, this project focuses on simplicity, performance, and modern web design.
+## Features
 
----
+- Prices from the free CoinGecko API, refreshed every 30 seconds.
+- A dash instead of a wrong price when the API cannot be reached.
 
-## 🔥 Features
-
-* 📈 **Real-time cryptocurrency prices**
-* 💎 Clean & modern UI design
-* 🧱 Fully responsive (desktop & mobile)
-* ⚡ Fast and lightweight
-* 🎯 Beginner-friendly project structure
-* 🌐 Uses live crypto price API
-
----
-
-## 🛠️ Tech Stack
-
-* **HTML5** – Structure
-* **CSS3** – Styling & layout
-* **JavaScript (ES6)** – Logic & API integration
-* **CoinGecko API** – Live crypto prices
-
----
-
-## 📂 Project Structure
-
-```
-CRYPTOLivepriceaction/
-│
-├── index.html
-├── style.css
-├── script.js
-├── images/
-│   ├── bitcoin.png
-│   ├── ethereum.png
-│   └── background.png
-└── README.md
-```
-
----
-
-## 🖥️ Live Demo
-
-👉 **Live Project:**
-[https://poorvjeet.github.io/CRYPTOLivepriceaction/](https://poorvjeet.github.io/CRYPTOLivepriceaction/)
-
-*(Enable GitHub Pages from Settings → Pages if not live yet)*
-
----
-
-## 📸 Preview
-
-*Add screenshots here for better visibility (recommended)*
-
-```
-![Crypto Live Price UI](images/preview.png)
-```
-
----
-
-## ⚙️ How to Run Locally
-
-1. Clone the repository
+## Run it
 
 ```bash
-git clone https://github.com/poorvjeet/CRYPTOLivepriceaction.git
-```
-
-2. Navigate into the project folder
-
-```bash
+git clone https://github.com/purvajitpatil/CRYPTOLivepriceaction.git
 cd CRYPTOLivepriceaction
 ```
 
-3. Open `index.html` in your browser
-   (No server required)
+Open `index.html` in a browser. No key or installation is needed.
 
----
+## Files
 
-## 📡 API Reference
+```
+index.html    page
+style.css     layout and styling
+script.js     loads and refreshes the prices
+images/       coin pictures and background
+```
 
-* **CoinGecko API**
-  [https://www.coingecko.com/en/api](https://www.coingecko.com/en/api)
+## Limits
 
----
-
-## 🧠 What I Learned
-
-* Working with real-time APIs
-* DOM manipulation using JavaScript
-* UI layering with `z-index`
-* Responsive web design principles
-* Git & GitHub workflow
-
----
-
-## 🚀 Future Improvements
-
-* 📊 Price trend charts
-* 🔔 Price alerts
-* 🌙 Dark mode
-* 🔄 Auto-refresh animation
-* 📱 Enhanced mobile UX
-
----
-
-## 🤝 Connect With Me
-
-* **LinkedIn:** [https://www.linkedin.com/in/your-link-here](https://www.linkedin.com/in/your-link-here)
-* **GitHub:** [https://github.com/poorvjeet](https://github.com/poorvjeet)
-
----
-
-## ⭐ Support
-
-If you like this project, **give it a star ⭐**
-It motivates me to build more awesome projects!
-
----
-
-### 👨‍💻 Author
-
-**Poorvjeet**
-
----
-
-If you want, I can:
-
-* Customize this README for **LinkedIn recruiters**
-* Add **badges**
-* Write a **killer LinkedIn post**
-* Improve repo structure
-
-Just tell me 👍
+A learning project: the menu links and buttons are placeholders, and nothing can be bought or sold. The free CoinGecko API limits how often it can be called.
